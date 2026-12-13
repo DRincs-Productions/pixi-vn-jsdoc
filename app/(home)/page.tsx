@@ -2,37 +2,37 @@ import { Card, Cards } from "fumadocs-ui/components/card";
 
 const sections = [
     {
-        title: "@drinc/pixi-vn",
+        title: "@drincs/pixi-vn",
         description: "Core visual novel engine API reference.",
         url: "/pixi-vn",
     },
     {
-        title: "@drinc/pixi-vn-json",
+        title: "@drincs/pixi-vn-json",
         description: "JSON-based narrative format API reference.",
         url: "/pixi-vn-json",
     },
     {
-        title: "@drinc/pixi-vn-ink",
+        title: "@drincs/pixi-vn-ink",
         description: "ink narration integration API reference.",
         url: "/pixi-vn-ink",
     },
     {
-        title: "@drinc/nqtr",
+        title: "@drincs/nqtr",
         description: "Navigation Quest Time Routine (NQTR) API reference.",
         url: "/nqtr",
     },
     {
-        title: "@drinc/pixi-vn-spine",
+        title: "@drincs/pixi-vn-spine",
         description: "Spine 2D integration API reference.",
         url: "/pixi-vn-spine",
     },
     {
-        title: "@drinc/pixi-vn-live2d",
+        title: "@drincs/pixi-vn-live2d",
         description: "Live2D integration API reference.",
         url: "/pixi-vn-live2d",
     },
     {
-        title: "@drinc/pixi-vn-ai",
+        title: "@drincs/pixi-vn-ai",
         description: "AI-generated content helpers API reference.",
         url: "/pixi-vn-ai",
     },
