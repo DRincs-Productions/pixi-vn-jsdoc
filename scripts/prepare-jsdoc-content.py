@@ -22,6 +22,8 @@ MODULES = (
     "content/pixi-vn-live2d",
     "content/pixi-vn-ai",
     "content/assetpack-plugin-aseprite",
+    "content/pixi-vn-rigby2d",
+    "content/pixi-vn-inventory",
 )
 
 # TypeDoc emits standard triple-backtick fences, so splitting on them keeps

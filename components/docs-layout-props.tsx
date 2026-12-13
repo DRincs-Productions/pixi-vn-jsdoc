@@ -58,6 +58,18 @@ export async function sidebar(): Promise<
                 description: "Auto-generated API reference",
                 url: `/assetpack-plugin-aseprite`,
             },
+            {
+                title: "@drincs/pixi-vn-rigby2d",
+                icon: <Image width={16} height={16} src="/icon.png" alt="Rigby2D" />,
+                description: "Auto-generated API reference",
+                url: `/pixi-vn-rigby2d`,
+            },
+            {
+                title: "@drincs/pixi-vn-inventory",
+                icon: <Image width={16} height={16} src="/icon.png" alt="Pixi’VN Inventory" />,
+                description: "Auto-generated API reference",
+                url: `/pixi-vn-inventory`,
+            },
         ],
     };
 }

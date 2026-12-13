@@ -7,6 +7,8 @@ import {
     jsdocPixiVnLive2dDocs,
     jsdocPixiVnSpineDocs,
     jsdocAssetpackPluginAsepriteDocs,
+    jsdocPixiVnRigby2dDocs,
+    jsdocPixiVnInventoryDocs,
 } from "collections/server";
 import { type InferPageType, loader } from "fumadocs-core/source";
 import { icons } from "lucide-react";
@@ -21,6 +23,8 @@ import {
     jsdocPixiVnRoute,
     jsdocPixiVnSpineRoute,
     jsdocAssetpackPluginAsepriteRoute,
+    jsdocPixiVnRigby2dRoute,
+    jsdocPixiVnInventoryRoute,
 } from "./shared";
 
 function createJsdocLoader(
@@ -66,6 +70,14 @@ export const jsdocAssetpackPluginAsepriteSource = createJsdocLoader(
     jsdocAssetpackPluginAsepriteRoute,
     jsdocAssetpackPluginAsepriteDocs.toFumadocsSource(),
 );
+export const jsdocPixiVnRigby2dSource = createJsdocLoader(
+    jsdocPixiVnRigby2dRoute,
+    jsdocPixiVnRigby2dDocs.toFumadocsSource(),
+);
+export const jsdocPixiVnInventorySource = createJsdocLoader(
+    jsdocPixiVnInventoryRoute,
+    jsdocPixiVnInventoryDocs.toFumadocsSource(),
+);
 
 export function getJsdocPageMarkdownUrl(
     page: { slugs: string[] },
@@ -77,7 +89,9 @@ export function getJsdocPageMarkdownUrl(
         | "pixi-vn-spine"
         | "pixi-vn-live2d"
         | "pixi-vn-ai"
-        | "assetpack-plugin-aseprite",
+        | "assetpack-plugin-aseprite"
+        | "pixi-vn-rigby2d"
+        | "pixi-vn-inventory",
 ) {
     const segments = [...page.slugs, "content.md"];
     const url = `${docsContentRoute}/${lib}/${segments.join("/")}`;

@@ -105,3 +105,23 @@ export const jsdocAssetpackPluginAsepriteDocs = createDocsCollection(
         },
     }),
 );
+
+export const jsdocPixiVnRigby2dDocs = createDocsCollection(
+    "content/pixi-vn-rigby2d",
+    applyMdxPreset({
+        rehypeCodeOptions: fullRehypeCodeOptions,
+        remarkCodeTabOptions: {
+            parseMdx: true,
+        },
+    }),
+);
+
+export const jsdocPixiVnInventoryDocs = createDocsCollection(
+    "content/pixi-vn-inventory",
+    applyMdxPreset({
+        rehypeCodeOptions: fullRehypeCodeOptions,
+        remarkCodeTabOptions: {
+            parseMdx: true,
+        },
+    }),
+);

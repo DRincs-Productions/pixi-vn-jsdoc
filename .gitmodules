@@ -30,3 +30,11 @@
 	path = content/assetpack-plugin-aseprite
 	url = https://github.com/DRincs-Productions/assetpack-plugin-aseprite.wiki.git
 	branch = master
+[submodule "content/pixi-vn-rigby2d"]
+	path = content/pixi-vn-rigby2d
+	url = https://github.com/DRincs-Productions/pixi-vn-rigby2d.wiki.git
+	branch = master
+[submodule "content/pixi-vn-inventory"]
+	path = content/pixi-vn-inventory
+	url = https://github.com/DRincs-Productions/pixi-vn-inventory.wiki.git
+	branch = master

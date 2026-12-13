@@ -27,6 +27,8 @@ MODULES = {
     "content/pixi-vn-live2d": "/pixi-vn-live2d",
     "content/pixi-vn-ai": "/pixi-vn-ai",
     "content/assetpack-plugin-aseprite": "/assetpack-plugin-aseprite",
+    "content/pixi-vn-rigby2d": "/pixi-vn-rigby2d",
+    "content/pixi-vn-inventory": "/pixi-vn-inventory",
 }
 
 LINK_RE = re.compile(r"\[([^\]]*)\]\(([^)]+)\)")

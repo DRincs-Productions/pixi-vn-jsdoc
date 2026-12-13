@@ -7,6 +7,8 @@ import {
     jsdocPixiVnSource,
     jsdocPixiVnSpineSource,
     jsdocAssetpackPluginAsepriteSource,
+    jsdocPixiVnRigby2dSource,
+    jsdocPixiVnInventorySource,
 } from "@/lib/source";
 import { llms } from "fumadocs-core/source";
 
@@ -38,6 +40,12 @@ export async function GET() {
         llms(jsdocAssetpackPluginAsepriteSource)
             .index()
             .then((t) => t.replaceAll("# Docs", "## assetpack-plugin-aseprite API")),
+        llms(jsdocPixiVnRigby2dSource)
+            .index()
+            .then((t) => t.replaceAll("# Docs", "## pixi-vn-rigby2d API")),
+        llms(jsdocPixiVnInventorySource)
+            .index()
+            .then((t) => t.replaceAll("# Docs", "## pixi-vn-inventory API")),
     ]);
 
     return new Response(parts.join("\n\n"));

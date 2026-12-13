@@ -9,6 +9,8 @@ import {
     jsdocPixiVnSource,
     jsdocPixiVnSpineSource,
     jsdocAssetpackPluginAsepriteSource,
+    jsdocPixiVnRigby2dSource,
+    jsdocPixiVnInventorySource,
 } from "@/lib/source";
 import {
     DocsBody,
@@ -63,6 +65,16 @@ const libConfig = {
         source: jsdocAssetpackPluginAsepriteSource,
         title: "assetpack-plugin-aseprite",
         githubUrl: "https://github.com/DRincs-Productions/assetpack-plugin-aseprite",
+    },
+    "pixi-vn-rigby2d": {
+        source: jsdocPixiVnRigby2dSource,
+        title: "pixi-vn-rigby2d",
+        githubUrl: "https://github.com/DRincs-Productions/pixi-vn-rigby2d",
+    },
+    "pixi-vn-inventory": {
+        source: jsdocPixiVnInventorySource,
+        title: "pixi-vn-inventory",
+        githubUrl: "https://github.com/DRincs-Productions/pixi-vn-inventory",
     },
 } as const;
 

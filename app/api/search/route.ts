@@ -6,6 +6,9 @@ import {
     jsdocPixiVnLive2dSource,
     jsdocPixiVnSource,
     jsdocPixiVnSpineSource,
+    jsdocPixiVnRigby2dSource,
+    jsdocPixiVnInventorySource,
+    jsdocAssetpackPluginAsepriteSource,
 } from "@/lib/source";
 import { createSearchAPI } from "fumadocs-core/search/server";
 
@@ -19,6 +22,9 @@ const allPages = [
     ...jsdocPixiVnSpineSource.getPages(),
     ...jsdocPixiVnLive2dSource.getPages(),
     ...jsdocPixiVnAiSource.getPages(),
+    ...jsdocAssetpackPluginAsepriteSource.getPages(),
+    ...jsdocPixiVnRigby2dSource.getPages(),
+    ...jsdocPixiVnInventorySource.getPages(),
 ];
 
 export const { staticGET: GET } = createSearchAPI("simple", {

@@ -8,6 +8,8 @@ import {
     jsdocPixiVnSource,
     jsdocPixiVnSpineSource,
     jsdocAssetpackPluginAsepriteSource,
+    jsdocPixiVnRigby2dSource,
+    jsdocPixiVnInventorySource,
 } from "@/lib/source";
 
 export const revalidate = false;
@@ -22,6 +24,8 @@ export async function GET() {
         ...jsdocPixiVnLive2dSource.getPages(),
         ...jsdocPixiVnAiSource.getPages(),
         ...jsdocAssetpackPluginAsepriteSource.getPages(),
+        ...jsdocPixiVnRigby2dSource.getPages(),
+        ...jsdocPixiVnInventorySource.getPages(),
     ].map(getLLMText);
 
     const scannedJsdoc = await Promise.all(jsdocScan);

@@ -12,6 +12,8 @@ export const jsdocPixiVnSpineRoute = "/pixi-vn-spine";
 export const jsdocPixiVnLive2dRoute = "/pixi-vn-live2d";
 export const jsdocPixiVnAiRoute = "/pixi-vn-ai";
 export const jsdocAssetpackPluginAsepriteRoute = "/assetpack-plugin-aseprite";
+export const jsdocPixiVnRigby2dRoute = "/pixi-vn-rigby2d";
+export const jsdocPixiVnInventoryRoute = "/pixi-vn-inventory";
 export const docsContentRoute = "/llms.mdx/docs";
 
 // fill this with your actual GitHub info, for example:

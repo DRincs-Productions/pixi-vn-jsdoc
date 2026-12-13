@@ -41,6 +41,16 @@ const sections = [
         description: "AssetPack plugin API for converting Aseprite files into PixiJS spritesheets.",
         url: "/assetpack-plugin-aseprite",
     },
+    {
+        title: "@drincs/pixi-vn-rigby2d",
+        description: "Rigby2D skeletal animation integration API reference.",
+        url: "/pixi-vn-rigby2d",
+    },
+    {
+        title: "@drincs/pixi-vn-inventory",
+        description: "Inventory and item management API reference.",
+        url: "/pixi-vn-inventory",
+    },
 ];
 
 export default function HomePage() {

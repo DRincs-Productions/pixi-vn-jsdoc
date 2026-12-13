@@ -44,7 +44,7 @@ jobs:
         '
     - name: Commit submodule updates if changed
       run: |
-          git add content/pixi-vn content/pixi-vn-json content/pixi-vn-ink content/nqtr content/pixi-vn-spine content/pixi-vn-live2d content/pixi-vn-ai
+          git add content/pixi-vn content/pixi-vn-json content/pixi-vn-ink content/nqtr content/pixi-vn-spine content/pixi-vn-live2d content/pixi-vn-ai content/assetpack-plugin-aseprite content/pixi-vn-rigby2d content/pixi-vn-inventory
           if ! git diff --staged --quiet; then
             git commit -m "chore: update jsdoc submodules to latest [skip ci]"
             git pull --rebase origin main
